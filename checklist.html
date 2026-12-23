@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PM Case Study Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#fafaf9;--card:#fff;--text:#1a1a1a;--sub:#6b6b6b;--hint:#9a9a9a;--border:#e8e8e8;--accent:#c4703c;--accent-bg:#fdf4ee;--accent-light:#fbead9;--check:#3d8b5f;--check-bg:#edf7f0;--danger:#c0392b;--phase-bg:#f5f5f4}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+.container{max-width:720px;margin:0 auto;padding:2rem 1.5rem 4rem}
+header{text-align:center;margin-bottom:2.5rem}
+h1{font-size:1.5rem;font-weight:600;margin-bottom:0.25rem}
+.subtitle{color:var(--sub);font-size:0.875rem}
+.tabs{display:flex;gap:8px;margin-bottom:1.5rem;justify-content:center}
+.tab{padding:10px 24px;border-radius:100px;border:1.5px solid var(--border);background:var(--card);cursor:pointer;font-size:0.875rem;font-weight:500;color:var(--sub);transition:all 0.2s}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.progress-wrap{margin-bottom:2rem}
+.progress-bar{height:8px;border-radius:4px;background:var(--border);overflow:hidden;margin-bottom:8px}
+.progress-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--accent),#d4894f);transition:width 0.4s ease}
+.progress-info{display:flex;justify-content:space-between;font-size:0.8rem;color:var(--sub)}
+.progress-pct{font-weight:600;color:var(--accent)}
+.phase{background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:1rem;overflow:hidden}
+.phase-header{display:flex;align-items:center;gap:12px;padding:16px 20px;cursor:pointer;user-select:none}
+.phase-header:hover{background:var(--phase-bg)}
+.phase-num{width:32px;height:32px;border-radius:50%;background:var(--accent-bg);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:0.8rem;font-weight:600;flex-shrink:0}
+.phase-num.done{background:var(--check-bg);color:var(--check)}
+.phase-title{font-weight:600;font-size:0.95rem;flex:1}
+.phase-meta{display:flex;align-items:center;gap:12px}
+.phase-time{font-size:0.75rem;color:var(--hint);background:var(--phase-bg);padding:4px 10px;border-radius:100px}
+.phase-count{font-size:0.75rem;color:var(--sub);font-weight:500}
+.phase-arrow{color:var(--hint);transition:transform 0.2s;font-size:0.8rem}
+.phase.open .phase-arrow{transform:rotate(180deg)}
+.phase-body{display:none;border-top:1px solid var(--border);padding:8px 0}
+.phase.open .phase-body{display:block}
+.task{display:flex;align-items:flex-start;gap:14px;padding:12px 20px;cursor:pointer;transition:background 0.15s}
+.task:hover{background:var(--phase-bg)}
+.checkbox{width:22px;height:22px;border-radius:6px;border:2px solid var(--border);flex-shrink:0;margin-top:1px;display:flex;align-items:center;justify-content:center;transition:all 0.2s}
+.task.checked .checkbox{background:var(--check);border-color:var(--check)}
+.task.checked .checkbox::after{content:'';width:6px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);margin-top:-2px}
+.task.checked .task-text{text-decoration:line-through;color:var(--hint)}
+.task-content{flex:1;min-width:0}
+.task-text{font-size:0.9rem;font-weight:500;line-height:1.5}
+.task-hint{font-size:0.8rem;color:var(--hint);margin-top:2px;line-height:1.4}
+.reset-wrap{text-align:center;margin-top:2rem}
+.reset-btn{padding:8px 20px;border-radius:8px;border:1px solid var(--border);background:var(--card);cursor:pointer;font-size:0.8rem;color:var(--sub);transition:all 0.2s}
+.reset-btn:hover{border-color:var(--danger);color:var(--danger)}
+.empty-state{text-align:center;padding:3rem 1rem;color:var(--hint);font-size:0.9rem}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>PM case study checklist</h1>
+<p class="subtitle">Track your product management work for each project</p>
+</header>
+
+<div class="tabs">
+<button class="tab active" data-proj="gov">GovGuide</button>
+<button class="tab" data-proj="dlib">D-Library</button>
+</div>
+
+<div class="progress-wrap">
+<div class="progress-bar"><div class="progress-fill" id="progFill" style="width:0%"></div></div>
+<div class="progress-info"><span id="progLabel">0 of 18 tasks</span><span class="progress-pct" id="progPct">0%</span></div>
+</div>
+
+<div id="phases"></div>
+
+<div class="reset-wrap">
+<button class="reset-btn" onclick="resetProject()">Reset progress for this project</button>
+</div>
+</div>
+
+<script>
+const DATA={
+gov:{name:'GovGuide',phases:[
+{title:'User research',time:'1-2 weeks',tasks:[
+{text:'Interview 5-10 people who\'ve used government services',hint:'Ask: what confused you? What did you wish existed?'},
+{text:'Create an empathy map from interview notes',hint:'Says, thinks, does, feels quadrants'},
+{text:'Define 2-3 user personas',hint:'e.g. first-time passport applicant, rural scholarship seeker'}
+]},
+{title:'Problem and market',time:'3-5 days',tasks:[
+{text:'Write a clear problem statement',hint:'Who has this problem, why it matters, how big it is'},
+{text:'Competitive analysis: MyScheme, Umang, state portals',hint:'Feature matrix: what they do, what\'s broken, your gap'},
+{text:'Define your unique value proposition',hint:'What does GovGuide do that nothing else does?'}
+]},
+{title:'PRD and design',time:'1 week',tasks:[
+{text:'Write a PRD',hint:'Goals, user stories, requirements, success metrics, scope'},
+{text:'Prioritize features using RICE or MoSCoW',hint:'Show trade-off reasoning, not just the ranking'},
+{text:'Map key user flows',hint:'e.g. "Find eligible schemes" end-to-end journey'}
+]},
+{title:'Metrics and testing',time:'1-2 weeks',tasks:[
+{text:'Define KPIs: task completion, time-on-task, NPS',hint:'Pick 3-5 metrics that prove the product works'},
+{text:'Get 10-20 real users to try GovGuide',hint:'Share on Reddit, WhatsApp groups, college peers'},
+{text:'Run usability tests: observe 5 users completing a task',hint:'Record where they get stuck, what they misunderstand'},
+{text:'Document findings and improvement priorities',hint:'What worked, what didn\'t, what to fix first'}
+]},
+{title:'Iterate and measure',time:'1-2 weeks',tasks:[
+{text:'Implement top 3 improvements from testing',hint:'Fix the biggest pain points first'},
+{text:'Measure before/after impact',hint:'e.g. task completion went from 60% to 85%'},
+{text:'Write the case study from your real work',hint:'Problem, research, decisions, build, results, learnings'},
+{text:'Add screenshots, user quotes, and data',hint:'Real evidence makes it credible in interviews'}
+]}
+]},
+dlib:{name:'D-Library',phases:[
+{title:'User research',time:'1-2 weeks',tasks:[
+{text:'Interview 5-10 students about knowledge management',hint:'How do they save, organize, and retrieve learning resources?'},
+{text:'Create an empathy map from interviews',hint:'Pain points around scattered bookmarks, lost notes, forgotten links'},
+{text:'Define 2-3 user personas',hint:'e.g. CS student, self-taught developer, research hobbyist'}
+]},
+{title:'Problem and market',time:'3-5 days',tasks:[
+{text:'Write a problem statement',hint:'Why existing tools (Notion, bookmarks, Drive) fail for this'},
+{text:'Competitive analysis: Notion, Raindrop, Pocket, Obsidian',hint:'What\'s their approach? Where do they fall short?'},
+{text:'Define D-Library\'s unique value: AI retrieval + MCP',hint:'What can D-Library do that Notion or Pocket can\'t?'}
+]},
+{title:'PRD and design',time:'1 week',tasks:[
+{text:'Write a PRD for D-Library',hint:'Goals, user stories, requirements, success metrics, scope'},
+{text:'Prioritize features using RICE or MoSCoW',hint:'Auto-categorization vs. search vs. MCP — what matters most?'},
+{text:'Map the key user flow: save to retrieve conversationally',hint:'End-to-end journey from "I found something" to "I need it back"'}
+]},
+{title:'Metrics and testing',time:'1-2 weeks',tasks:[
+{text:'Define KPIs: retrieval accuracy, time-to-find, weekly saves',hint:'Pick metrics that prove the AI retrieval actually helps'},
+{text:'Get 10-15 classmates to use D-Library for 1 week',hint:'Task: save 10 resources, then find one conversationally'},
+{text:'Run usability tests on 5 users',hint:'Watch them save and retrieve — where do they struggle?'},
+{text:'Document findings and priorities',hint:'Categorization accuracy? Search relevance? Onboarding friction?'}
+]},
+{title:'Iterate and measure',time:'1-2 weeks',tasks:[
+{text:'Implement top 3 improvements from testing',hint:'Focus on the biggest retrieval and categorization pain points'},
+{text:'Measure before/after impact',hint:'e.g. retrieval accuracy improved from 70% to 90%'},
+{text:'Write the case study from your real work',hint:'Problem, research, decisions, build, results, learnings'},
+{text:'Add screenshots, user quotes, and data',hint:'Real evidence makes it credible in interviews'}
+]}
+]}
+};
+
+let current='gov';
+function getState(proj){try{return JSON.parse(localStorage.getItem('pm-checklist-'+proj))||{}}catch(e){return{}}}
+function saveState(proj,state){try{localStorage.setItem('pm-checklist-'+proj,JSON.stringify(state))}catch(e){}}
+
+function render(){
+const proj=DATA[current];
+const state=getState(current);
+const container=document.getElementById('phases');
+let html='';
+let totalTasks=0,totalDone=0;
+proj.phases.forEach((phase,pi)=>{
+let phaseDone=0;
+phase.tasks.forEach((t,ti)=>{const k=pi+'-'+ti;if(state[k])phaseDone++});
+totalTasks+=phase.tasks.length;
+totalDone+=phaseDone;
+const allDone=phaseDone===phase.tasks.length;
+const isOpen=!allDone;
+html+=`<div class="phase${isOpen?' open':''}" data-phase="${pi}">
+<div class="phase-header" onclick="togglePhase(this)">
+<div class="phase-num${allDone?' done':''}">${allDone?'&#10003;':(pi+1)}</div>
+<div class="phase-title">${phase.title}</div>
+<div class="phase-meta">
+<span class="phase-time">${phase.time}</span>
+<span class="phase-count">${phaseDone}/${phase.tasks.length}</span>
+<span class="phase-arrow">&#9660;</span>
+</div>
+</div>
+<div class="phase-body">`;
+phase.tasks.forEach((t,ti)=>{
+const k=pi+'-'+ti;
+const checked=state[k]?'checked':'';
+html+=`<div class="task ${checked}" onclick="toggleTask('${k}',this)">
+<div class="checkbox"></div>
+<div class="task-content">
+<div class="task-text">${t.text}</div>
+<div class="task-hint">${t.hint}</div>
+</div>
+</div>`;
+});
+html+=`</div></div>`;
+});
+container.innerHTML=html;
+const pct=totalTasks?Math.round(totalDone/totalTasks*100):0;
+document.getElementById('progFill').style.width=pct+'%';
+document.getElementById('progLabel').textContent=totalDone+' of '+totalTasks+' tasks';
+document.getElementById('progPct').textContent=pct+'%';
+}
+
+function togglePhase(el){el.closest('.phase').classList.toggle('open')}
+
+function toggleTask(key,el){
+const state=getState(current);
+state[key]=!state[key];
+saveState(current,state);
+render();
+}
+
+function resetProject(){
+if(confirm('Reset all progress for '+DATA[current].name+'?')){
+localStorage.removeItem('pm-checklist-'+current);
+render();
+}
+}
+
+document.querySelectorAll('.tab').forEach(tab=>{
+tab.addEventListener('click',()=>{
+document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+tab.classList.add('active');
+current=tab.dataset.proj;
+render();
+});
+});
+
+render();
+</script>
+</body>
+</html>

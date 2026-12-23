@@ -1,3 +1,9 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Mahavishnu KK — product management portfolio. GovGuide, FairFare, D-Library.">
 <title>Mahavishnu KK</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
@@ -185,6 +191,21 @@ button, input, select, textarea { font: inherit; }
 .pres-desc { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-2xs); }
 @media (max-width: 40rem) { .edu-grid { grid-template-columns: 1fr; } }
 
+.about-lead { font-size: var(--text-lead); color: var(--color-ink-2); max-width: 50ch; margin-bottom: var(--space-2xl); line-height: 1.55; }
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap-columns); }
+.principle { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+.principle h3 { margin-bottom: var(--space-xs); }
+.principle p { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; }
+@media (max-width: 40rem) { .principles { grid-template-columns: 1fr; } }
+
+.comp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap-columns); }
+.comp-card { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+.comp-num { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-xs); font-variant-numeric: tabular-nums; }
+.comp-card h3 { margin-bottom: var(--space-md); }
+@media (max-width: 40rem) { .comp-grid { grid-template-columns: 1fr; } }
+
+.journey-desc { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; margin-top: var(--space-2xs); }
+
 .footer { background: var(--color-band); color: var(--color-band-text); padding-block: var(--section-gap-s); }
 .footer h2 { color: var(--color-band-text); }
 .footer-lead { font-size: var(--text-lead); color: var(--color-band-muted); max-width: 42ch; margin-bottom: var(--space-xl); line-height: 1.45; }
@@ -194,6 +215,8 @@ button, input, select, textarea { font: inherit; }
 .contact-item span { user-select: all; }
 .footer-bar { border-top: var(--rule-hair) solid color-mix(in oklab, var(--color-band-text) 15%, transparent); padding-top: var(--space-lg); font-size: var(--text-xs); color: var(--color-band-muted); }
 </style>
+</head>
+<body>
 
 <nav class="nav" id="mainNav">
   <div class="container nav-inner">
@@ -202,10 +225,10 @@ button, input, select, textarea { font: inherit; }
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
     </button>
     <ul class="nav-links">
-      <li><a href="#experience">Experience</a></li>
+      <li><a href="#about">About</a></li>
       <li><a href="#work">Work</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
+      <li><a href="#journey">Journey</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
@@ -230,41 +253,28 @@ button, input, select, textarea { font: inherit; }
   </div>
 </header>
 
-<section id="experience" class="section section--alt">
+<section id="about" class="section">
   <div class="container">
-    <div class="section-head reveal"><h2>Experience</h2></div>
-    <div class="set">
-      <div class="exp-entry reveal">
-        <div class="exp-meta-col">
-          <span class="exp-date">2024 to present</span>
-          <span class="exp-org">TheZiZiWorld</span>
-          <span class="exp-role">Product and business operations</span>
-        </div>
-        <div>
-          <ul class="exp-bullets">
-            <li>Segmented buyer personas to define product mix and channel-specific pricing for D2C expansion</li>
-            <li>Built brand identity and digital acquisition channels from zero for a new retail line</li>
-            <li>Coordinated manufacturing, logistics, and retail stakeholders through product launch</li>
-          </ul>
-        </div>
+    <div class="section-head reveal"><h2>About</h2></div>
+    <p class="about-lead reveal">I study problems before writing a line of code. With a CS degree, product ops experience, and PM training in progress, I bring engineering depth to product thinking.</p>
+    <div class="principles reveal">
+      <div class="principle">
+        <h3>Research first</h3>
+        <p>Decisions grounded in user evidence, not assumptions</p>
       </div>
-      <div class="exp-entry reveal">
-        <div class="exp-meta-col">
-          <span class="exp-date">Jul to Nov 2026</span>
-          <span class="exp-org">Zoho Rural Development</span>
-          <span class="exp-role">Development program, completed</span>
-        </div>
-        <div>
-          <ul class="exp-bullets">
-            <li>Intensive training in development, testing, and product management with hands-on projects</li>
-          </ul>
-        </div>
+      <div class="principle">
+        <h3>Ship and measure</h3>
+        <p>A product is only as good as its impact data</p>
+      </div>
+      <div class="principle">
+        <h3>Build across functions</h3>
+        <p>Align engineering, design, and business toward one outcome</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="work" class="section">
+<section id="work" class="section section--alt">
   <div class="container">
     <div class="section-head reveal"><h2>Selected work</h2></div>
     <div class="case-list">
@@ -283,15 +293,6 @@ button, input, select, textarea { font: inherit; }
           <div>
             <div class="case-block-label">The problem</div>
             <p>Citizens face fragmented government services: eligibility, documentation, and procedures scattered across sources with no unified guide.</p>
-          </div>
-          <div>
-            <div class="case-block-label">Approach</div>
-            <ol class="case-steps">
-              <li><span class="case-step-num">1</span><span>Problem discovery mapping citizen needs across 50+ government schemes</span></li>
-              <li><span class="case-step-num">2</span><span>Designed adaptive information architecture for mandatory, optional, and conditional requirements</span></li>
-              <li><span class="case-step-num">3</span><span>Chose conditional branching over flat checklists, trading complexity for personalized accuracy</span></li>
-              <li><span class="case-step-num">4</span><span>Built full-stack application (Java, Spring Boot, MySQL, React) using agentic AI workflows</span></li>
-            </ol>
           </div>
           <div>
             <div class="case-block-label">Outcome</div>
@@ -318,17 +319,9 @@ button, input, select, textarea { font: inherit; }
             <p>Pricing transparency gap in ride-hailing: unexpected surges, driver pressure, cancellations.</p>
           </div>
           <div>
-            <div class="case-block-label">Approach</div>
-            <ol class="case-steps">
-              <li><span class="case-step-num">1</span><span>Analyzed fare transparency across three ride-hailing platforms</span></li>
-              <li><span class="case-step-num">2</span><span>Chose mutual-approval over fixed-fare, trading simplicity for trust</span></li>
-              <li><span class="case-step-num">3</span><span>Defined user flows and KPIs: cancellation rate, disputes, NPS</span></li>
-            </ol>
-          </div>
-          <div>
             <div class="case-block-label">Outcome</div>
             <div class="case-outcome">
-              <p>KPI framework (cancellation rate, disputes, NPS) and user flows for a mutual-approval mechanism.</p>
+              <p>KPI framework and user flows for a mutual-approval fare mechanism addressing cancellation rate, disputes, and NPS.</p>
             </div>
           </div>
         </div>
@@ -350,14 +343,6 @@ button, input, select, textarea { font: inherit; }
             <p>Learning resources scattered across platforms and documents with no unified way to organize knowledge.</p>
           </div>
           <div>
-            <div class="case-block-label">Approach</div>
-            <ol class="case-steps">
-              <li><span class="case-step-num">1</span><span>Mapped how users collect and lose knowledge across platforms</span></li>
-              <li><span class="case-step-num">2</span><span>Designed auto-categorization by source and topic into structured folders</span></li>
-              <li><span class="case-step-num">3</span><span>Built MVP with link submission and intelligent categorization; converting to MCP for AI integration</span></li>
-            </ol>
-          </div>
-          <div>
             <div class="case-block-label">Outcome</div>
             <div class="case-outcome">
               <p>Working MVP that accepts links and documents, auto-organizes into a structured hierarchy. Conversational retrieval in progress.</p>
@@ -369,68 +354,95 @@ button, input, select, textarea { font: inherit; }
   </div>
 </section>
 
-<section id="skills" class="section section--alt">
+<section id="skills" class="section">
   <div class="container">
-    <div class="section-head reveal"><h2>Skills</h2></div>
-    <div class="skills-grid">
-      <div class="skills-group span-2 reveal">
-        <h3>Product management</h3>
+    <div class="section-head reveal"><h2>Competencies</h2></div>
+    <div class="comp-grid">
+      <div class="comp-card reveal">
+        <div class="comp-num">01</div>
+        <h3>Strategy and discovery</h3>
         <ul class="skills-list">
           <li>Problem discovery</li>
           <li>User research</li>
           <li>Requirement analysis</li>
-          <li>Information architecture</li>
           <li>Product strategy</li>
-          <li>Prioritization</li>
           <li>Go-to-market</li>
         </ul>
       </div>
-      <div class="skills-group reveal">
-        <h3>Analytical</h3>
+      <div class="comp-card reveal">
+        <div class="comp-num">02</div>
+        <h3>Execution and analysis</h3>
         <ul class="skills-list">
+          <li>Prioritization</li>
           <li>Root cause analysis</li>
           <li>Data-driven decisions</li>
           <li>KPI tracking</li>
-          <li>Cross-functional work</li>
+          <li>Information architecture</li>
         </ul>
       </div>
-      <div class="skills-group reveal">
-        <h3>Business operations</h3>
+      <div class="comp-card reveal">
+        <div class="comp-num">03</div>
+        <h3>Technical and operations</h3>
         <ul class="skills-list">
+          <li>Java / Spring Boot</li>
+          <li>React / MySQL</li>
+          <li>Agentic AI / MCP</li>
           <li>Pricing strategy</li>
           <li>Supply chain ops</li>
-          <li>Customer segmentation</li>
-          <li>Stakeholder management</li>
-        </ul>
-      </div>
-      <div class="skills-group span-2 reveal">
-        <h3>Technical</h3>
-        <ul class="tools-list">
-          <li>Java</li>
-          <li>Spring Boot</li>
-          <li>MySQL</li>
-          <li>React</li>
-          <li>Agentic AI</li>
-          <li>MCP</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<section id="education" class="section">
+<section id="journey" class="section section--alt">
   <div class="container">
-    <div class="section-head reveal"><h2>Education</h2></div>
-    <div class="edu-grid">
-      <div class="edu-card crop reveal">
-        <h3>Computer science, B.E.</h3>
-        <div class="edu-meta">2020 to 2024, CGPA 8.6 / 10</div>
-        <p>Algorithms, databases, and software engineering.</p>
+    <div class="section-head reveal"><h2>Journey</h2></div>
+    <div class="set">
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">2024</span>
+          <span class="exp-org">B.E. Computer Science</span>
+        </div>
+        <div>
+          <p class="journey-desc">Graduated with 8.6 CGPA. Algorithms, databases, software engineering.</p>
+        </div>
       </div>
-      <div class="edu-card crop reveal">
-        <h3>Product management</h3>
-        <div class="edu-meta">Great Learning &middot; IBM (Coursera, in progress)</div>
-        <p>Discovery, personas, and lifecycle methods.</p>
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">2024 to present</span>
+          <span class="exp-org">TheZiZiWorld</span>
+        </div>
+        <div>
+          <p class="journey-desc">Product and business operations. Buyer personas, D2C pricing, brand identity, stakeholder coordination.</p>
+        </div>
+      </div>
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">Jul to Nov 2026</span>
+          <span class="exp-org">Zoho Rural Development</span>
+        </div>
+        <div>
+          <p class="journey-desc">Intensive program in development, testing, and product management.</p>
+        </div>
+      </div>
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">2026</span>
+          <span class="exp-org">PM certifications</span>
+        </div>
+        <div>
+          <p class="journey-desc">Great Learning product management. IBM product management on Coursera, in progress.</p>
+        </div>
+      </div>
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">2026</span>
+          <span class="exp-org">Three products built</span>
+        </div>
+        <div>
+          <p class="journey-desc">GovGuide, FairFare, D-Library: from problem discovery through shipped code.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -485,3 +497,5 @@ button, input, select, textarea { font: inherit; }
   document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
 })();
 </script>
+</body>
+</html>
