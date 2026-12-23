@@ -1,0 +1,487 @@
+<title>Mahavishnu KK</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Index-First · genre: editorial · theme: Studio (deal 3/3, seed product-manager-personal-portfolio-c8bd·740e1b60·2026-11-13·r0) · job: hire · draw: manual
+ * hero: wordmark-construction · nav: edge-aligned · footer: ink-band · imagery: none · signature: the name under metric guides on a proof grid
+ * axes: light/roman-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P_pass H_pass E_pass S_pass R_pass V_pass · weakest: imagery, no photographs — slots ready for the user&rsquo;s own later */
+/* waive 26b: no form controls on the page, :disabled is inapplicable */
+
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --text-hero: clamp(3.5rem, 7vw + 0.5rem, 6.5rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1200px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 64px; --section-gap: 80px; --section-gap-l: 96px;
+  --z-base: 1; --z-raised: 10; --z-sticky-nav: 300; --z-toast: 500;
+  --color-paper: oklch(97.2% 0.006 215); --color-paper-2: oklch(94% 0.009 215); --color-paper-3: oklch(90.5% 0.011 215); --color-paper-hi: oklch(99% 0.004 215);
+  --color-ink: oklch(16% 0.032 250); --color-ink-2: oklch(34% 0.022 245); --color-muted: oklch(49% 0.018 240);
+  --color-rule: oklch(84% 0.010 225);
+  --color-accent: oklch(68% 0.172 50); --color-accent-fill: oklch(42% 0.10 48); --color-accent-ink: oklch(16% 0.032 250); --color-focus: oklch(52% 0.15 48);
+  --color-dot: color-mix(in oklab, var(--color-ink) 20%, transparent); --color-mark: color-mix(in oklab, var(--color-ink) 72%, transparent);
+  --color-mask: oklch(100% 0.004 215);
+  --font-display: "Hedvig Letters Serif", ui-serif, Georgia, serif; --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 3px; --radius-pill: 3px; --rule-hair: 1px;
+  --shadow-sheet: 1px 2px 0 color-mix(in oklab, var(--color-ink) 7%, transparent), 10px 18px 36px -14px color-mix(in oklab, var(--color-ink) 32%, transparent);
+  --tracking-display: -0.022em; --display-weight: 400;
+  --color-band: oklch(16% 0.032 250); --color-band-text: oklch(93% 0.005 215); --color-band-muted: oklch(56% 0.012 230);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: var(--z-toast); background: var(--color-paper); }
+::selection { background: color-mix(in oklab, var(--color-accent) 22%, transparent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; font-optical-sizing: auto; }
+h2 { max-width: 30ch; font-size: var(--text-section); }
+h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-left: max(var(--gutter), env(safe-area-inset-left, 0px)); padding-right: max(var(--gutter), env(safe-area-inset-right, 0px)); }
+
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 48px; --section-gap: 64px; --section-gap-l: 80px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 40px; --section-gap: 48px; --section-gap-l: 64px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+
+.proof { background-image: radial-gradient(circle at 1px 1px, var(--color-dot) 1px, transparent 1.4px); background-size: 24px 24px; }
+
+.crop { position: relative; --crop-l: 8px; --crop-o: 12px; }
+.crop::before {
+  content: ""; position: absolute; inset: calc(-1 * var(--crop-o)); pointer-events: none; z-index: var(--z-base);
+  background:
+    linear-gradient(var(--color-mark),var(--color-mark)) left 0 top var(--crop-o) / var(--crop-l) 1px no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) left var(--crop-o) top 0 / 1px var(--crop-l) no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) right 0 top var(--crop-o) / var(--crop-l) 1px no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) right var(--crop-o) top 0 / 1px var(--crop-l) no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) left 0 bottom var(--crop-o) / var(--crop-l) 1px no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) left var(--crop-o) bottom 0 / 1px var(--crop-l) no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) right 0 bottom var(--crop-o) / var(--crop-l) 1px no-repeat,
+    linear-gradient(var(--color-mark),var(--color-mark)) right var(--crop-o) bottom 0 / 1px var(--crop-l) no-repeat;
+}
+
+.btn { position: relative; display: inline-flex; align-items: center; gap: var(--space-xs); border: var(--rule-hair) solid var(--color-ink); border-radius: 2px; min-height: 48px; padding-inline: var(--space-lg); font-family: var(--font-body); font-weight: 500; font-size: var(--text-md); color: var(--color-ink); cursor: pointer; background: transparent; transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-sheet); }
+.btn:active { transform: translateY(0); }
+.btn::after { content: ""; position: absolute; inset: 2px; border: var(--rule-hair) solid var(--color-mark); border-radius: 1px; pointer-events: none; }
+.btn--primary { background: var(--color-accent-fill); color: var(--color-paper); border-color: var(--color-accent-fill); }
+.btn--primary::after { border-color: color-mix(in oklab, var(--color-paper) 20%, transparent); }
+.btn:disabled, .btn[aria-disabled="true"] { background: var(--color-paper-2); color: var(--color-ink-2); border-color: var(--color-rule); cursor: not-allowed; pointer-events: none; }
+.btn--primary:disabled, .btn--primary[aria-disabled="true"] { background: var(--color-paper-2); color: var(--color-ink-2); border-color: var(--color-rule); }
+
+.js .reveal { opacity: 0; transform: translateY(20px); transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out); }
+.js .reveal.visible { opacity: 1; transform: translateY(0); }
+@keyframes draw-guide { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.nav { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; z-index: var(--z-sticky-nav); padding-block: var(--space-md); transition: background var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); border-bottom: var(--rule-hair) solid transparent; }
+.nav.scrolled { background: color-mix(in oklab, var(--color-paper) 88%, transparent); backdrop-filter: blur(16px) saturate(1.4); -webkit-backdrop-filter: blur(16px) saturate(1.4); border-bottom-color: var(--color-rule); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.nav-wordmark { font-family: var(--font-display); font-size: var(--text-lg); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); color: var(--color-ink); }
+.nav-links { display: flex; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; }
+.nav-links a { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); transition: color var(--dur-short) var(--ease-out); }
+.nav-links a:hover { color: var(--color-ink); }
+.nav-toggle { display: none; background: none; border: none; color: var(--color-ink); cursor: pointer; padding: var(--space-xs); }
+@media (max-width: 40rem) {
+  .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: color-mix(in oklab, var(--color-paper) 95%, transparent); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: var(--rule-hair) solid var(--color-rule); flex-direction: column; padding: var(--space-md); gap: var(--space-xs); }
+  .nav-links.open { display: flex; }
+  .nav-toggle { display: block; }
+}
+
+.hero { min-height: 100svh; display: flex; align-items: center; padding-block: var(--space-4xl) var(--space-3xl); position: relative; }
+.hero-proof { position: absolute; inset: 0; mask-image: linear-gradient(to bottom, var(--color-mask) 40%, transparent 80%); -webkit-mask-image: linear-gradient(to bottom, var(--color-mask) 40%, transparent 80%); }
+.hero-content { position: relative; z-index: var(--z-base); }
+
+.wordmark { position: relative; padding-block: var(--space-xl) var(--space-lg); margin-bottom: var(--space-lg); }
+.wordmark h1 { font-size: var(--text-hero); line-height: 1; letter-spacing: var(--tracking-display); color: var(--color-ink); position: relative; z-index: var(--z-raised); }
+.wordmark-guides { position: absolute; inset: 0; pointer-events: none; }
+.wordmark-guide { position: absolute; left: 0; right: 20%; height: var(--rule-hair); background: var(--color-accent); transform-origin: left; animation: draw-guide 0.8s var(--ease-out) both; }
+.wordmark-guide:nth-child(2) { animation-delay: 80ms; }
+.wordmark-guide:nth-child(3) { animation-delay: 160ms; }
+.wordmark-guide:nth-child(4) { animation-delay: 240ms; }
+.wordmark-guide:nth-child(5) { animation-delay: 320ms; }
+.wordmark-label { position: absolute; right: 0; font-family: var(--font-body); font-size: 0.6875rem; font-weight: 500; color: var(--color-muted); white-space: nowrap; transform: translateY(-130%); font-variant-numeric: tabular-nums; }
+@media (max-width: 40rem) { .wordmark-guide { right: 0; } .wordmark-label { display: none; } }
+
+.hero-role { font-size: var(--text-lead); color: var(--color-ink-2); line-height: 1.45; margin-bottom: var(--space-md); }
+.hero-sentence { font-size: var(--text-md); color: var(--color-ink-2); max-width: 48ch; line-height: 1.55; margin-bottom: var(--space-xl); }
+.hero-actions { display: flex; gap: var(--space-md); flex-wrap: wrap; }
+
+.section { padding-block: var(--section-gap); }
+.section--alt { background: var(--color-paper-2); color: var(--color-ink); }
+.section-head { margin-bottom: var(--space-2xl); }
+
+.set { border-top: var(--rule-hair) solid var(--color-ink); }
+.set > * { border-bottom: var(--rule-hair) solid var(--color-rule); }
+
+.exp-entry { display: grid; grid-template-columns: 200px 1fr; gap: var(--gap-columns); padding-block: var(--space-xl); }
+.exp-meta-col { display: flex; flex-direction: column; gap: var(--space-2xs); }
+.exp-date { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.exp-org { font-family: var(--font-display); font-size: var(--text-title); font-weight: var(--display-weight); letter-spacing: var(--tracking-display); color: var(--color-ink); line-height: 1.2; }
+.exp-role { font-size: var(--text-sm); color: var(--color-ink-2); }
+.exp-bullets { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-sm); }
+.exp-bullets li { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; padding-left: var(--space-lg); position: relative; }
+.exp-bullets li::before { content: ""; position: absolute; left: var(--space-xs); top: 0.65em; width: 4px; height: 4px; border-radius: 50%; background: var(--color-rule); }
+@media (max-width: 40rem) { .exp-entry { grid-template-columns: 1fr; gap: var(--space-sm); } }
+
+.case-list { display: flex; flex-direction: column; gap: var(--space-2xl); }
+.case-sheet { background: var(--color-paper-hi); color: var(--color-ink); box-shadow: var(--shadow-sheet); border-radius: var(--radius-card); --crop-l: 10px; --crop-o: 16px; }
+.case-header { padding: var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.case-header h3 { font-size: var(--text-display-s); margin-bottom: var(--space-xs); }
+.case-desc { font-size: var(--text-sm); color: var(--color-ink-2); }
+.case-tags { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: var(--space-md) var(--space-xl); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.tag { font-size: var(--text-xs); font-weight: 500; color: var(--color-ink-2); padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-2); }
+.case-body { padding: var(--space-xl); display: flex; flex-direction: column; gap: var(--space-xl); }
+.case-block-label { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-sm); }
+.case-block p { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; }
+.case-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-md); }
+.case-steps li { display: grid; grid-template-columns: var(--space-xl) 1fr; gap: var(--space-md); font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; }
+.case-step-num { font-weight: 500; color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.case-outcome { background: var(--color-paper-2); padding: var(--space-lg); }
+.case-outcome p { color: var(--color-ink); }
+.case-skills { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.case-skills-head { font-size: var(--text-xs); font-weight: 500; color: var(--color-muted); width: 100%; margin-bottom: var(--space-2xs); }
+@media (max-width: 40rem) {
+  .case-header, .case-body { padding: var(--space-lg); }
+  .case-tags { padding: var(--space-sm) var(--space-lg); }
+  .case-steps li { grid-template-columns: var(--space-lg) 1fr; gap: var(--space-sm); }
+}
+
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); row-gap: var(--space-xl); }
+.skills-group { border-top: var(--rule-hair) solid var(--color-ink); padding-top: var(--space-lg); }
+.skills-group.span-2 { grid-column: span 2; }
+.skills-group h3 { margin-bottom: var(--space-md); }
+.skills-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.skills-list li { font-size: var(--text-sm); color: var(--color-ink-2); padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper); transition: color var(--dur-short) var(--ease-out), background var(--dur-short) var(--ease-out); }
+.skills-list li:hover { color: var(--color-ink); background: var(--color-paper-3); }
+.tools-list { display: flex; flex-wrap: wrap; gap: var(--space-xs); list-style: none; padding: 0; margin: 0; }
+.tools-list li { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink-2); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-pill); border: var(--rule-hair) solid var(--color-rule); transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.tools-list li:hover { color: var(--color-ink); border-color: var(--color-ink); }
+@media (max-width: 40rem) {
+  .skills-grid { grid-template-columns: 1fr; }
+  .skills-group.span-2 { grid-column: span 1; }
+}
+
+.edu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap-columns); }
+.edu-card { background: var(--color-paper-hi); color: var(--color-ink); box-shadow: var(--shadow-sheet); border-radius: var(--radius-card); padding: var(--space-xl); --crop-l: 8px; --crop-o: 10px; }
+.edu-card h3 { margin-bottom: var(--space-2xs); }
+.edu-meta { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); margin-bottom: var(--space-md); font-variant-numeric: tabular-nums; }
+.edu-card p { font-size: var(--text-sm); color: var(--color-ink-2); line-height: 1.65; }
+.pres-list { margin-top: var(--space-xl); border-top: var(--rule-hair) solid var(--color-ink); }
+.pres-item { padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.pres-title { font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); }
+.pres-desc { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-2xs); }
+@media (max-width: 40rem) { .edu-grid { grid-template-columns: 1fr; } }
+
+.footer { background: var(--color-band); color: var(--color-band-text); padding-block: var(--section-gap-s); }
+.footer h2 { color: var(--color-band-text); }
+.footer-lead { font-size: var(--text-lead); color: var(--color-band-muted); max-width: 42ch; margin-bottom: var(--space-xl); line-height: 1.45; }
+.contact-row { display: flex; gap: var(--space-xl); flex-wrap: wrap; margin-bottom: var(--space-3xl); }
+.contact-item { display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); color: var(--color-band-text); }
+.contact-item svg { width: 18px; height: 18px; stroke: var(--color-accent); fill: none; stroke-width: 2; flex-shrink: 0; }
+.contact-item span { user-select: all; }
+.footer-bar { border-top: var(--rule-hair) solid color-mix(in oklab, var(--color-band-text) 15%, transparent); padding-top: var(--space-lg); font-size: var(--text-xs); color: var(--color-band-muted); }
+</style>
+
+<nav class="nav" id="mainNav">
+  <div class="container nav-inner">
+    <a href="#" class="nav-wordmark">KK</a>
+    <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-proof proof" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <div class="wordmark reveal">
+      <div class="wordmark-guides" aria-hidden="true">
+        <div class="wordmark-guide" style="top:13%"><span class="wordmark-label">Cap height 700</span></div>
+        <div class="wordmark-guide" style="top:76%"><span class="wordmark-label">Baseline 0</span></div>
+      </div>
+      <h1>Mahavishnu KK</h1>
+    </div>
+    <p class="hero-role reveal">Product management meets engineering</p>
+    <p class="hero-sentence reveal">I research problems, set direction, and ship the software.</p>
+    <div class="hero-actions reveal">
+      <a href="#work" class="btn btn--primary">View case studies</a>
+      <a href="#contact" class="btn">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="experience" class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><h2>Experience</h2></div>
+    <div class="set">
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">2024 to present</span>
+          <span class="exp-org">TheZiZiWorld</span>
+          <span class="exp-role">Product and business operations</span>
+        </div>
+        <div>
+          <ul class="exp-bullets">
+            <li>Segmented buyer personas to define product mix and channel-specific pricing for D2C expansion</li>
+            <li>Built brand identity and digital acquisition channels from zero for a new retail line</li>
+            <li>Coordinated manufacturing, logistics, and retail stakeholders through product launch</li>
+          </ul>
+        </div>
+      </div>
+      <div class="exp-entry reveal">
+        <div class="exp-meta-col">
+          <span class="exp-date">Jul to Nov 2026</span>
+          <span class="exp-org">Zoho Rural Development</span>
+          <span class="exp-role">Development program, completed</span>
+        </div>
+        <div>
+          <ul class="exp-bullets">
+            <li>Intensive training in development, testing, and product management with hands-on projects</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="section">
+  <div class="container">
+    <div class="section-head reveal"><h2>Selected work</h2></div>
+    <div class="case-list">
+      <article class="case-sheet crop reveal">
+        <div class="case-header">
+          <h3>GovGuide</h3>
+          <p class="case-desc">Government services companion covering 50+ schemes, from research to deployed application</p>
+        </div>
+        <div class="case-tags">
+          <span class="tag">Problem discovery</span>
+          <span class="tag">Information architecture</span>
+          <span class="tag">Full-stack development</span>
+          <span class="tag">AI-assisted engineering</span>
+        </div>
+        <div class="case-body">
+          <div>
+            <div class="case-block-label">The problem</div>
+            <p>Citizens face fragmented government services: eligibility, documentation, and procedures scattered across sources with no unified guide.</p>
+          </div>
+          <div>
+            <div class="case-block-label">Approach</div>
+            <ol class="case-steps">
+              <li><span class="case-step-num">1</span><span>Problem discovery mapping citizen needs across 50+ government schemes</span></li>
+              <li><span class="case-step-num">2</span><span>Designed adaptive information architecture for mandatory, optional, and conditional requirements</span></li>
+              <li><span class="case-step-num">3</span><span>Chose conditional branching over flat checklists, trading complexity for personalized accuracy</span></li>
+              <li><span class="case-step-num">4</span><span>Built full-stack application (Java, Spring Boot, MySQL, React) using agentic AI workflows</span></li>
+            </ol>
+          </div>
+          <div>
+            <div class="case-block-label">Outcome</div>
+            <div class="case-outcome">
+              <p>Deployed platform delivering personalized eligibility, documents, and procedures. Full lifecycle from discovery through shipped code.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case-sheet crop reveal">
+        <div class="case-header">
+          <h3>FairFare</h3>
+          <p class="case-desc">Ride-hailing fare transparency and product design</p>
+        </div>
+        <div class="case-tags">
+          <span class="tag">Product strategy</span>
+          <span class="tag">Root cause analysis</span>
+          <span class="tag">Market analysis</span>
+          <span class="tag">KPI tracking</span>
+        </div>
+        <div class="case-body">
+          <div>
+            <div class="case-block-label">The problem</div>
+            <p>Pricing transparency gap in ride-hailing: unexpected surges, driver pressure, cancellations.</p>
+          </div>
+          <div>
+            <div class="case-block-label">Approach</div>
+            <ol class="case-steps">
+              <li><span class="case-step-num">1</span><span>Analyzed fare transparency across three ride-hailing platforms</span></li>
+              <li><span class="case-step-num">2</span><span>Chose mutual-approval over fixed-fare, trading simplicity for trust</span></li>
+              <li><span class="case-step-num">3</span><span>Defined user flows and KPIs: cancellation rate, disputes, NPS</span></li>
+            </ol>
+          </div>
+          <div>
+            <div class="case-block-label">Outcome</div>
+            <div class="case-outcome">
+              <p>KPI framework (cancellation rate, disputes, NPS) and user flows for a mutual-approval mechanism.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="case-sheet crop reveal">
+        <div class="case-header">
+          <h3>D-Library</h3>
+          <p class="case-desc">Cross-platform knowledge library with AI-powered retrieval</p>
+        </div>
+        <div class="case-tags">
+          <span class="tag">Product discovery</span>
+          <span class="tag">Information architecture</span>
+          <span class="tag">MVP development</span>
+          <span class="tag">MCP integration</span>
+        </div>
+        <div class="case-body">
+          <div>
+            <div class="case-block-label">The problem</div>
+            <p>Learning resources scattered across platforms and documents with no unified way to organize knowledge.</p>
+          </div>
+          <div>
+            <div class="case-block-label">Approach</div>
+            <ol class="case-steps">
+              <li><span class="case-step-num">1</span><span>Mapped how users collect and lose knowledge across platforms</span></li>
+              <li><span class="case-step-num">2</span><span>Designed auto-categorization by source and topic into structured folders</span></li>
+              <li><span class="case-step-num">3</span><span>Built MVP with link submission and intelligent categorization; converting to MCP for AI integration</span></li>
+            </ol>
+          </div>
+          <div>
+            <div class="case-block-label">Outcome</div>
+            <div class="case-outcome">
+              <p>Working MVP that accepts links and documents, auto-organizes into a structured hierarchy. Conversational retrieval in progress.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="section section--alt">
+  <div class="container">
+    <div class="section-head reveal"><h2>Skills</h2></div>
+    <div class="skills-grid">
+      <div class="skills-group span-2 reveal">
+        <h3>Product management</h3>
+        <ul class="skills-list">
+          <li>Problem discovery</li>
+          <li>User research</li>
+          <li>Requirement analysis</li>
+          <li>Information architecture</li>
+          <li>Product strategy</li>
+          <li>Prioritization</li>
+          <li>Go-to-market</li>
+        </ul>
+      </div>
+      <div class="skills-group reveal">
+        <h3>Analytical</h3>
+        <ul class="skills-list">
+          <li>Root cause analysis</li>
+          <li>Data-driven decisions</li>
+          <li>KPI tracking</li>
+          <li>Cross-functional work</li>
+        </ul>
+      </div>
+      <div class="skills-group reveal">
+        <h3>Business operations</h3>
+        <ul class="skills-list">
+          <li>Pricing strategy</li>
+          <li>Supply chain ops</li>
+          <li>Customer segmentation</li>
+          <li>Stakeholder management</li>
+        </ul>
+      </div>
+      <div class="skills-group span-2 reveal">
+        <h3>Technical</h3>
+        <ul class="tools-list">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>MySQL</li>
+          <li>React</li>
+          <li>Agentic AI</li>
+          <li>MCP</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="section">
+  <div class="container">
+    <div class="section-head reveal"><h2>Education</h2></div>
+    <div class="edu-grid">
+      <div class="edu-card crop reveal">
+        <h3>Computer science, B.E.</h3>
+        <div class="edu-meta">2020 to 2024, CGPA 8.6 / 10</div>
+        <p>Algorithms, databases, and software engineering.</p>
+      </div>
+      <div class="edu-card crop reveal">
+        <h3>Product management</h3>
+        <div class="edu-meta">Great Learning &middot; IBM (Coursera, in progress)</div>
+        <p>Discovery, personas, and lifecycle methods.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="footer">
+  <div class="container">
+    <h2 class="reveal">Let&rsquo;s build something</h2>
+    <p class="footer-lead reveal">Seeking APM roles where ops experience and engineering depth make products better.</p>
+    <div class="contact-row reveal">
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>kkmahavishnu@email.com</span>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        <span>+91 6369548996</span>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        <span>linkedin.com/in/mahavishnu-kk</span>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+        <span>github.com/mahavishnu-kk</span>
+      </div>
+    </div>
+    <div class="footer-bar">&copy; 2026 Mahavishnu KK</div>
+  </div>
+</footer>
+
+<script>
+(function() {
+  document.documentElement.classList.add('js');
+  var nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', function() {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var id = this.getAttribute('href');
+      if (id === '#') return;
+      var el = document.querySelector(id);
+      if (el) { e.preventDefault(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); document.querySelector('.nav-links').classList.remove('open'); }
+    });
+  });
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(function(el) { observer.observe(el); });
+})();
+</script>
